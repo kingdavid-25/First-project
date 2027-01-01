@@ -16,7 +16,7 @@ Open `index.html` in a browser. The page loads Bootstrap and icon assets from pu
 
 ## Live Demo
 
-[Open the deployed project](https://first-project-af1unygq7-kingdavid-25s-projects.vercel.app)
+[Open the deployed project](https://first-project-git-main-kingdavid-25s-projects.vercel.app)
 
 ## Project Status
 Learning project. Some links and controls are visual placeholders rather than connected product features.
