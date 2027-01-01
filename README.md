@@ -14,5 +14,9 @@ The page explores a dashboard-style welcome area and promotional sections for im
 ## Run Locally
 Open `index.html` in a browser. The page loads Bootstrap and icon assets from public CDNs.
 
+## Live Demo
+
+[Open the deployed project](https://first-project-af1unygq7-kingdavid-25s-projects.vercel.app)
+
 ## Project Status
 Learning project. Some links and controls are visual placeholders rather than connected product features.
